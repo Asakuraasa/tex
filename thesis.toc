@@ -13,15 +13,14 @@
 \contentsline {section}{\numberline {3.2}U-Netに基づく領域分割モデルの構築}{13}{section*.14}%
 \contentsline {section}{\numberline {3.3}パッチ推論による領域分割}{15}{section*.15}%
 \contentsline {section}{\numberline {3.4}実験結果}{17}{section*.16}%
-\contentsline {chapter}{\numberline {第4章}混合ガウスモデルを用いた生物的肌変動の可視化}{18}{section*.17}%
-\contentsline {section}{\numberline {4.1}ポルフィリンの時系列データ構築}{18}{section*.18}%
-\contentsline {section}{\numberline {4.2}混合ガウスモデルによる周期変動の定式化}{20}{section*.19}%
-\contentsline {section}{\numberline {4.3}閾値調整によるターンオーバー周期の最適化}{22}{section*.20}%
+\contentsline {chapter}{\numberline {第4章}混合ガウスモデルを用いた生物的肌変動の可視化}{19}{section*.17}%
+\contentsline {section}{\numberline {4.1}ポルフィリンの時系列データ構築}{19}{section*.18}%
+\contentsline {section}{\numberline {4.2}混合ガウスモデルによる周期変動の定式化}{21}{section*.19}%
+\contentsline {section}{\numberline {4.3}閾値調整によるターンオーバー周期の最適化}{23}{section*.20}%
 \contentsline {section}{\numberline {4.4}実験結果}{25}{section*.21}%
-\contentsline {chapter}{\numberline {第5章}結論}{26}{section*.22}%
-\contentsline {section}{\numberline {5.1}まとめ}{26}{section*.23}%
-\contentsline {section}{\numberline {5.2}今後の展望}{26}{section*.24}%
-\contentsline {chapter}{謝辞}{27}{section*.26}%
-\contentsline {chapter}{参考文献}{28}{section*.26}%
-\contentsline {chapter}{研究業績}{30}{section*.28}%
-\contentsline {chapter}{ソースコード}{31}{section*.30}%
+\contentsline {chapter}{\numberline {第5章}結論}{28}{section*.22}%
+\contentsline {section}{\numberline {5.1}まとめ}{28}{section*.23}%
+\contentsline {section}{\numberline {5.2}今後の展望}{28}{section*.24}%
+\contentsline {chapter}{謝辞}{29}{section*.26}%
+\contentsline {chapter}{参考文献}{30}{section*.26}%
+\contentsline {chapter}{研究業績}{32}{section*.28}%
